@@ -1,5 +1,52 @@
 In the world of artificial intelligence, “**Prompt Engineering**” is the key to unlocking the full potential of AI models like GPT. By crafting clear, targeted inputs, you can guide AI to generate more accurate, relevant, and useful responses. This skill is essential for everything from research to creativity.
 However, the term “**Prompt Engineering**” has sparked some controversy, as many find it overhyped and misleading. In this article, we dive into the intricacies of prompt engineering, why it's misunderstood, and how it can enhance AI-driven tasks. Whether you're a beginner or experienced, this guide helps you master AI interaction with ease.
+
+## Table Of Content
+
+1. Chapter 1: What Is Prompt Engineering?
+
+2. Chapter 2: Why Do People Hate the Term “**Prompt Engineering**”?
+
+3. Chapter 3: What Is "Prompt Paranoia"?
+
+4. Chapter 4: Is It Different From “Writer’s Block”?
+
+5. Chapter 5: Common Terminologies in Prompt Engineering
+
+6. Chapter 6: Turn Panoramic Photo into Scrolling Video
+
+7. Chapter 7: How To Make A Python Video?
+
+7.1. 1st Generative AI Prompt
+
+7.2. 2nd Generative AI Prompt
+
+7.3. 3rd Generative AI Prompt
+
+8. Chapter 8: Doing Homework With Generative AI
+
+8.1. Option 1: Unfamiliar Language
+
+8.2. Option 2: Familiar Language
+
+8.3. Break Down the Problem or Assignment
+
+8.4. Do the Research or Gather Information
+
+9.5. Work Through the Problem
+
+9.6. Check Your Work
+
+9.7. Ask for Suggestions or Improvements
+
+9.8. Learn from Mistakes
+
+9.9. Ask for Additional Resources or Practice
+
+9.10. Final Review
+
+9. Chapter 9: Create Sales Data In Excel And Analyze & Create Graphs
+
 ## Chapter 1: What Is Prompt Engineering?
 It’s a practice of creating clear and effective input questions or instructions to get the best responses from AI models like GPT. By carefully designing how you ask something, you can guide the AI to give more accurate, relevant, and helpful answers. This can include adding details about the tone, style, or type of information you want.
 Good prompt engineering helps reduce confusion and makes the AI understand what you need more easily. It’s an important skill for using AI tools in a way that gets the results you want, whether for work, research, or creativity.
@@ -15,11 +62,12 @@ The term “**Prompt Engineering**” has caused frustration for many. Despite b
 8. **Exclusivity of "Engineering"** - The word “**Engineering**” suggests deep technical knowledge, but creating AI prompts doesn’t require that level of expertise. Using "engineering" for it feels misleading or inappropriate to some.
 
 People dislike “**Prompt Engineering**” because it feels overhyped, unclear, and sometimes used for commercial gain. The process is simple and accessible, making the term seem misleading and confusing without a clear definition.
+
 ## Chapter 3: What Is "Prompt Paranoia"?
 “**Prompt Paranoia**” is when people feel anxious or unsure about writing prompts for AI. They worry the AI might not understand them correctly or give wrong answers. As a result, they overthink and spend too much time trying to make the prompt perfect, even though it's not necessary.
 ## Chapter 4: Is It Different From “Writer’s Block”?
 “**Prompt Paranoia**” and “**Writer’s Block**” are different. Prompt Paranoia happens when someone feels worried or anxious about writing the perfect prompt for AI. They overthink how to ask; afraid the AI won’t understand or give a wrong answer.
-On the other hand, Writer’s Block is when a person can’t think of ideas or find the right words to write. It’s not about worrying over details, but about feeling stuck or uninspired. So, Prompt Paranoia is about fear of making mistakes with AI, while Writer’s Block is about struggling to come up with ideas or start writing.
+On the other hand, Writer’s Block is when a person can’t think of ideas or find the right words to write. It’s not about worrying over details, but about feeling stuck or uninspired. So, Prompt Paranoia is about the fear of making mistakes with AI, while Writer’s Block is about struggling to come up with ideas or start writing.
 ## Chapter 5: Common Terminologies in Prompt Engineering
 Prompt engineering is about creating clear instructions for AI to get the right responses. Knowing the key terms helps you use AI more effectively and get the results you want.
 1. “**Personas**” are made-up profiles that represent different types of users. They help create responses that fit each user's needs. For example, a “Student” persona might need simple explanations, while a "**Professional**" persona might want more detailed, technical information. This makes responses more useful.
