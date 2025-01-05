@@ -3,49 +3,53 @@ However, the term “**Prompt Engineering**” has sparked some controversy, as 
 
 ## Table Of Content
 
-1. Chapter 1: What Is Prompt Engineering?
+1. [Chapter 1: What Is Prompt Engineering?](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-1-what-is-prompt-engineering)
 
-2. Chapter 2: Why Do People Hate the Term “**Prompt Engineering**”?
+2. [Chapter 2: Why Do People Hate the Term “**Prompt Engineering**”?](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-2-why-do-people-hate-the-term-prompt-engineering)
 
-3. Chapter 3: What Is "Prompt Paranoia"?
+3. [Chapter 3: What Is "Prompt Paranoia"?](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-3-what-is-prompt-paranoia)
 
-4. Chapter 4: Is It Different From “Writer’s Block”?
+4. [Chapter 4: Is It Different From “Writer’s Block”?](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-4-is-it-different-from-writers-block)
 
-5. Chapter 5: Common Terminologies in Prompt Engineering
+5. [Chapter 5: Common Terminologies in Prompt Engineering](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-4-is-it-different-from-writers-block)
 
-6. Chapter 6: Turn Panoramic Photo into Scrolling Video
+6. [Chapter 6: Turn Panoramic Photo into Scrolling Video](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-4-is-it-different-from-writers-block)
 
-7. Chapter 7: How To Make A Python Video?
+6.1. [Prompt:](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#prompt)
 
-7.1. 1st Generative AI Prompt
+6.2. [Additional Details to Adjust for Specific Needs:](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#additional-details-to-adjust-for-specific-needs)
 
-7.2. 2nd Generative AI Prompt
+7. [Chapter 7: How To Make A Python Video?](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-7-how-to-make-a-python-video)
 
-7.3. 3rd Generative AI Prompt
+7.1. [1st Generative AI Prompt](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#1st-generative-ai-prompt)
 
-8. Chapter 8: Doing Homework With Generative AI
+7.2. [2nd Generative AI Prompt](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#2nd-generative-ai-prompt)
 
-8.1. Option 1: Unfamiliar Language
+7.3. [3rd Generative AI Prompt](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#3rd-generative-ai-prompt)
 
-8.2. Option 2: Familiar Language
+8. [Chapter 8: Doing Homework With Generative AI](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-8-doing-homework-with-generative-ai)
 
-8.3. Break Down the Problem or Assignment
+8.1. [Option 1: Unfamiliar Language](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#option-1-unfamiliar-language)
 
-8.4. Do the Research or Gather Information
+8.2. [Option 2: Familiar Language](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#option-2-familiar-language)
 
-9.5. Work Through the Problem
+8.3. [Break Down the Problem or Assignment](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#break-down-the-problem-or-assignment)
 
-9.6. Check Your Work
+8.4. [Do the Research or Gather Information](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#do-the-research-or-gather-information)
 
-9.7. Ask for Suggestions or Improvements
+9.5. [Work Through the Problem](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#work-through-the-problem)
 
-9.8. Learn from Mistakes
+9.6. [Check Your Work](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#check-your-work)
 
-9.9. Ask for Additional Resources or Practice
+9.7. [Ask for Suggestions or Improvements](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#ask-for-suggestions-or-improvements)
 
-9.10. Final Review
+9.8. [Learn from Mistakes](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#learn-from-mistakes)
 
-9. Chapter 9: Create Sales Data In Excel And Analyze & Create Graphs
+9.9. [Ask for Additional Resources or Practice](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#ask-for-additional-resources-or-practice)
+
+9.10. [Final Review](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#final-review)
+
+9. [Chapter 9: Create Sales Data In Excel And Analyze & Create Graphs](https://github.com/Indian-By-The-Way/Prompt-Engineering-Experience-The-Power-Of-Artificial-Intelligence/wiki/Prompt-Engineering:-Experience-The-Power-Of-Artificial-Intelligence#chapter-9-create-sales-data-in-excel-and-analyze--create-graphs)
 
 ## Chapter 1: What Is Prompt Engineering?
 It’s a practice of creating clear and effective input questions or instructions to get the best responses from AI models like GPT. By carefully designing how you ask something, you can guide the AI to give more accurate, relevant, and helpful answers. This can include adding details about the tone, style, or type of information you want.
