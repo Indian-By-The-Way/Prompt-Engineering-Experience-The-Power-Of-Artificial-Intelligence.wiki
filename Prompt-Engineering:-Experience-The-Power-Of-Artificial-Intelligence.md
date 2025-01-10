@@ -97,6 +97,9 @@ To optimize your panoramic photo transformation into a scrolling video, addition
 4. Looping - If you want the video to loop seamlessly, mention that explicitly.
 5. **Software or Tool Specifics** - If you're using specific software, you could add instructions related to that tool (e.g., “Using **Adobe Premiere Pro**, make sure the motion is achieved via keyframed pan or '**Ken Burns**' effect" or "In **AI-based video software**, adjust for motion parallax if available”).
 This prompt will provide a clear direction for creating a smooth scrolling video from a panoramic photo, either manually or through AI-driven software.
+
+By fine-tuning details like speed, direction, and transitions, the panoramic photo can be converted into a dynamic scrolling video. These adjustments ensure the final product aligns with creative goals and viewer expectations.
+
 ## Chapter 7: How To Make A Python Video?
 Creating a Python video can be a fun and engaging way to share coding knowledge. In this guide, we'll explore the essential steps for making a Python tutorial video.
 ### 1st Generative AI Prompt
