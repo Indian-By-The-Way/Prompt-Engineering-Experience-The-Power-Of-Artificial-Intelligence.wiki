@@ -207,7 +207,7 @@ If you have homework in a language you're not familiar with, Generative AI can d
 6. **Write in the Homework Language with Guidance** - If you need to write in a foreign language (e.g., Spanish, French, etc.), you can ask Generative AI to help you write the homework. For example: “Can you help me write an essay in Spanish on climate change?” Generative AI can suggest phrasing, vocabulary, and even grammar corrections in the target language.
 7. **Check Grammar and Sentence Structure** - After you’ve written your answers, you can ask Generative AI to check your grammar or sentence structure in the language you're working with. For example: “Can you check if this sentence is correct in French?”
 8. **Practice and Learn the Language** - You can turn the homework process into a learning opportunity. For example, if you're working with a language you're not familiar with, you can ask Generative AI for translations of words, pronunciation help, or an explanation of grammatical rules.
-By using these strategies, Generative AI can guide you through the process and help you complete your homework successfully, even if it's in a language you're not fluent in.
+
 ### Option 2: Familiar Language
 If you're familiar with the language of your homework, using Generative AI can be a great way to clarify doubts, strengthen your understanding, and complete the work more efficiently. Here’s a step-by-step guide on how to approach homework when you're familiar with the language:
 ### Understand the Homework Task Clearly
