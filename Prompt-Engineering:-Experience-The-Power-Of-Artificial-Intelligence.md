@@ -82,6 +82,7 @@ Prompt engineering is about creating clear instructions for AI to get the right 
 6. “**Baby Steps**” means breaking a task into small and easy steps. This helps the model give clear and simple answers. For example, instead of asking for a whole essay, you could first ask the model to list the main points before writing the full response.
 7. “**Lost In The Middle**” happens when a prompt is too vague or unclear, causing the model to give a weak or incomplete answer. For example, asking “Explain History” without saying which time period or event you mean can lead to a broad, unfocused response.
 Understanding prompt engineering terms helps you work better with AI. As AI keeps improving, knowing these words helps you use it in the best way to get accurate, useful results.
+
 Mastering prompt engineering terminology enhances communication and optimization within AI projects. By familiarizing ourselves with key concepts, we can better tailor AI interactions and achieve more accurate, reliable, and consistent results.
 ## Chapter 6: Turn Panoramic Photo into Scrolling Video
 To create a perfect AI prompt for turning a panoramic photo into a scrolling video, the goal is to guide the model or software (like a video editing tool or AI-based software) to process and animate the image into a smooth, continuous panning video effect. Here's a well-structured prompt that you can use for this purpose:
